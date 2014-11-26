@@ -3,4 +3,5 @@ All of the libraries that this module depends on have to be compiled into a zip 
 
 1. Install QIdle from the git repo via pip: `pip install --upgrade git+https://github.com/ColinDuquesnoy/QIdle.git`
 2. Install the cadquery, pyqode.core, pyqode.qt and pyqode.python packages via pip: `pip install --upgrade cadquery pyqode.core pyqode.qt pyqode.python`
-3. Run the script in the `Tools` directory.
+3. Run `python ./package_libraries.py' in the `Tools` directory.
+4. Replace the libraries.zip file in the Libs directory with the one that's generated.
