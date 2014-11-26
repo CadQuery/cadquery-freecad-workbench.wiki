@@ -1,3 +1,1 @@
-
-# Index
-* [Developer Documentation](https://github.com/jmwright/cadquery-freecad-module/wiki/Developer-Documentation)
+This wiki holds information on using and developing this module.
