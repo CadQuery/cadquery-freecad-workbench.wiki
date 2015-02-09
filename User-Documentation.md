@@ -20,7 +20,9 @@ Click the *Download ZIP* button for this project, extract the zip file, and copy
 
 Once you have installed the module and started FreeCAD, you should see a CadQuery entry in the Workbenches pull down list.
 
+[[images/CadQuery_In_Workbenches_Menu.png]]
 
+Once you have selected the CadQuery workbench, a CadQuery menu will appear in the menu bar.
 
 # Troubleshooting
 
