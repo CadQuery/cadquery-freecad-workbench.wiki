@@ -16,6 +16,12 @@ Click the *Download ZIP* button for this project, extract the zip file, and copy
 * /Applications/FreeCAD.app/Contents/Mod
 * /Applications/FreeCAD.app/Mod
 
+# Getting Started
+
+Once you have installed the module and started FreeCAD, you should see a CadQuery entry in the Workbenches pull down list.
+
+
+
 # Troubleshooting
 
 You may get a `No module named QtNetwork` error on Ubuntu based systems when you select the module in FreeCAD. If you do, run the following command line from a terminal to fix this issue.
