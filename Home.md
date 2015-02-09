@@ -4,7 +4,12 @@ This module for FreeCAD is the fastest and easiest way to get started with CadQu
 
 If you're a user, please read on below to get started. If you're a developer, you might want to have a look at the [Developer Documentation](https://github.com/jmwright/cadquery-freecad-module/wiki/Developer-Documentation).
 
-# Installation
+**Contents**
+<a href="#installation">Installation</a>
+<a href="#getting_started">Getting Started</a>
+<a href="#troubleshooting">Troubleshooting</a>
+
+## <a name="installation">Installation</a>
 
 **Requires FreeCAD 0.14 or newer**
 
@@ -22,7 +27,7 @@ Click the *Download ZIP* button for this project, extract the zip file, and copy
 * /Applications/FreeCAD.app/Contents/Mod
 * /Applications/FreeCAD.app/Mod
 
-# Getting Started
+## <a name="getting_started">Getting Started</a>
 
 Once you have installed the module and started FreeCAD, you should see a CadQuery entry in the Workbenches pull down list.
 
@@ -51,7 +56,7 @@ Now that you're familiar with the environment, you can start looking at examples
 
 If you have any questions, please feel free to use the issue tracker on this project to ask.
 
-# Troubleshooting
+## <a name="troubleshooting">Troubleshooting</a>
 
 You may get a `No module named QtNetwork` error on Ubuntu based systems when you select the module in FreeCAD. If you do, run the following command line from a terminal to fix this issue.
 ```
