@@ -4,10 +4,10 @@ This module for FreeCAD is the fastest and easiest way to get started with CadQu
 
 If you're a user, please read on below to get started. If you're a developer, you might want to have a look at the [Developer Documentation](https://github.com/jmwright/cadquery-freecad-module/wiki/Developer-Documentation).
 
-**Contents**
-<a href="#installation">Installation</a>
-<a href="#getting_started">Getting Started</a>
-<a href="#troubleshooting">Troubleshooting</a>
+## Contents
+* <a href="#installation">Installation</a>
+* <a href="#getting_started">Getting Started</a>
+* <a href="#troubleshooting">Troubleshooting</a>
 
 ## <a name="installation">Installation</a>
 
