@@ -38,13 +38,13 @@ Once you have selected the CadQuery workbench, a CadQuery menu will appear in th
 [[images/CadQuery_Main_Screen_and_Window.png]]
 
 The menu items are as follows, and many of the items have associated shortcut keys listed.
-* _New Script_ - Starts a new CadQuery script for you, using a template to help get you started.
-* _Open Script_ - Allows you to open a CadQuery script that was previously created.
-* _Save Script_ - Saves the current CadQuery script to disk. Presents you with a Save-As dialog if this is the first time saving the file.
+* _New Script_ (Alt+N) - Starts a new CadQuery script for you, using a template to help get you started.
+* _Open Script_ (Alt+O) - Allows you to open a CadQuery script that was previously created.
+* _Save Script_ (Alt+S) - Saves the current CadQuery script to disk. Presents you with a Save-As dialog if this is the first time saving the file.
 * _Save Script As_ - Allows you to save a copy of your script with a different name.
 * _Close Script_ - Closes the current CadQuery script and removes it from the code and 3D views.
 * _Examples_ (sub-menu) - Holds a list of all the CadQuery examples that are bundled with this module. They're a great tool for learning CadQuery.
-* _Execute Script_ - Takes the code in your script and executes it to generate geometry in the 3D view.
+* _Execute Script_ (F2) - Takes the code in your script and executes it to generate geometry in the 3D view.
 * _Clear Output_ - Clears all output from the Report View. This comes in handy during a heavy script debugging session.
 
 There are three main sections to the CadQuery workbench.
