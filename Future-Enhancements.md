@@ -9,3 +9,4 @@
 * Automatic save on execute
 * Automatically reload from disk without prompting
 * Automatically execute on reload
+* User defined paths to the FreeCAD library. Matching feature request is [here](https://github.com/jmwright/cadquery-freecad-module/issues/48). 
