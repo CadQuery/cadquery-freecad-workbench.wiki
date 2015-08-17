@@ -19,7 +19,7 @@ If you're a user, please read on below to get started. If you're a developer, yo
 * [Video: Ubuntu Linux Installation Tutorial](http://youtu.be/InZu8jgaYCA)
 * [Video: Windows Installation Tutorial](https://www.youtube.com/watch?v=dWw4Y_ah-8k)
 
-Download the archive for the [current release](https://github.com/jmwright/cadquery-freecad-module/releases/tag/v0.1.8) of this project, extract the archive, and copy the `CadQuery` directory to FreeCAD's `Mod` directory on your system. The module is implemented completely in Python so it should just work the next time you start FreeCAD. Some typical `Mod` directory locations are as follows.
+Download the archive for the [current release](https://github.com/jmwright/cadquery-freecad-module/releases/tag/v0.2.0) of this project, extract the archive, and copy the `CadQuery` directory to FreeCAD's `Mod` directory on your system. The module is implemented completely in Python so it should just work the next time you start FreeCAD. Some typical `Mod` directory locations are as follows.
 
 ***Linux***
 * ~/.FreeCAD/Mod <-- Best place to install under linux
