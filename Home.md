@@ -61,7 +61,7 @@ Now that you're familiar with the environment, you can start looking at examples
 If you have any questions, please feel free to use the issue tracker on this project to ask.
 
 ## <a name="whatsnext">What's next?</a> 
-We have a [tutorials page](https://github.com/jmwright/cadquery-freecad-module/wiki/Tutorials) to help you get up to speed on CadQuery scripting.
+We have a [tutorials page](https://github.com/jmwright/cadquery-freecad-module/wiki/Tutorials) for CadQuery to help you get up to speed on CadQuery scripting.
 
 ## <a name="troubleshooting">Troubleshooting</a>
 
