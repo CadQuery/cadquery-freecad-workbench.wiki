@@ -58,10 +58,14 @@ There are three main sections to the CadQuery workbench.
 
 Now that you're familiar with the environment, you can start looking at examples. You can choose any of the included examples from the Examples sub-menu, and then press F2 or select the _Execute Script_ menu item to execute the example. Complete documentation for CadQuery is available on the [ParametricParts.com documentation page](http://parametricparts.com/docs/).
 
-If you have any questions, please feel free to use the issue tracker on this project to ask.
-
 ## <a name="whatsnext">What's next?</a> 
 We have a [tutorials page](https://github.com/jmwright/cadquery-freecad-module/wiki/Tutorials) for CadQuery to help you get up to speed on CadQuery scripting.
+
+There are also examples bundled with this module that start from the basics and advance through advanced scripting. To access them, expand the _Examples_ submenu under the _CadQuery_ menu.
+
+[[images/Examples_Submenu.png]]
+
+If you have any questions, we have a [Google Group](https://groups.google.com/forum/#!forum/cadquery) that you can join to get help from the core developers and other users.
 
 ## <a name="troubleshooting">Troubleshooting</a>
 
