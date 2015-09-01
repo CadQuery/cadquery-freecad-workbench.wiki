@@ -7,3 +7,16 @@ All of the libraries that this module depends on have to be compiled into a zip 
 4. Install the cadquery, pyqode.core, pyqode.qt and pyqode.python packages via pip: `pip install --upgrade cadquery pyqode.core pyqode.qt pyqode.python`
 5. Run `python ./package_libraries.py gen` in the `Tools` directory.
 6. Replace the libs.zip file in the Libs directory with the one that's generated.
+
+## Future Enhancements
+
+### Configuration File Settings
+
+* Select a light or dark theme
+* Set default directory for open/save dialogs
+* ParametricParts.com user name
+* Enable/disable experimental code. This would allow us to experiment with more difficult and far reaching features without affecting the non-power users, like adding CQ code to the editor by clicking a button in the GUI.
+* Automatic save on execute
+* Automatically reload from disk without prompting
+* Automatically execute on reload
+* User defined paths to the FreeCAD library. Matching feature request is [here](https://github.com/jmwright/cadquery-freecad-module/issues/48). 
