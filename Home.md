@@ -15,10 +15,6 @@ If you're a user, please read on below to get started. If you're a developer, yo
 
 **Requires FreeCAD 0.14 or newer**
 
-#### <a name="tutorialvids">Tutorial Videos</a>
-* [Video: Ubuntu Linux Installation Tutorial](http://youtu.be/InZu8jgaYCA)
-* [Video: Windows Installation Tutorial](https://www.youtube.com/watch?v=dWw4Y_ah-8k)
-
 Download the archive for the [current release](https://github.com/jmwright/cadquery-freecad-module/releases/tag/v0.2.0) of this project, extract the archive, and copy the `CadQuery` directory to FreeCAD's `Mod` directory on your system. The module is implemented completely in Python so it should just work the next time you start FreeCAD. Some typical `Mod` directory locations are as follows.
 
 ***Linux***
@@ -63,6 +59,9 @@ There are three main sections to the CadQuery workbench.
 Now that you're familiar with the environment, you can start looking at examples. You can choose any of the included examples from the Examples sub-menu, and then press F2 or select the _Execute Script_ menu item to execute the example. Complete documentation for CadQuery is available on the [ParametricParts.com documentation page](http://parametricparts.com/docs/).
 
 If you have any questions, please feel free to use the issue tracker on this project to ask.
+
+## <a name="whatsnext">What's next?</a> 
+We have a [tutorials page](https://github.com/jmwright/cadquery-freecad-module/wiki/Tutorials) to help you get up to speed on CadQuery scripting.
 
 ## <a name="troubleshooting">Troubleshooting</a>
 
