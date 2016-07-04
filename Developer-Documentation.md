@@ -6,7 +6,7 @@ All of the libraries that this module depends on have to be compiled into a zip 
 3. Install git (if needed): `sudo apt-get install git`
 4. Install QIdle from the git repo via pip: `pip install --upgrade git+https://github.com/ColinDuquesnoy/QIdle.git`
 5. Install pyflakes via pip: `pip install --upgrade pyflakes`
-6. Install the cadquery, pyqode.core, pyqode.qt and pyqode.python packages via pip: `pip install --upgrade cadquery pyparsing frosted pyqode.core pyqode.qt pyqode.python`
+6. Install the cadquery, pyqode.core, pyqode.qt and pyqode.python packages via pip: `pip install --upgrade cadquery pyparsing pint frosted pyqode.core pyqode.qt pyqode.python`
 7. Run `python ./package_libraries.py gen` in the `Tools` directory.
 8. Replace the libs.zip file in the Libs directory with the one that's generated.
 
