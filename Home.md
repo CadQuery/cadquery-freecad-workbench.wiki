@@ -61,6 +61,8 @@ Now that you're familiar with the environment, you can start looking at examples
 ## <a name="whatsnext">What's next?</a> 
 We have a [tutorials page](https://github.com/jmwright/cadquery-freecad-module/wiki/Tutorials) for CadQuery to help you get up to speed on CadQuery scripting.
 
+The [CadQuery documentation](http://dcowden.github.io/cadquery/) has a [reference page](http://dcowden.github.io/cadquery/apireference.html) that list all the operations and functions available in the CadQuery API.
+
 There are also examples bundled with this module that start from the basics and advance through advanced scripting. To access them, expand the _Examples_ submenu under the _CadQuery_ menu.
 
 [[images/Examples_Submenu.png]]
