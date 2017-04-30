@@ -67,6 +67,8 @@ There are also examples bundled with this module that start from the basics and 
 
 [[images/Examples_Submenu.png]]
 
+An [Advanced Usage document](https://github.com/jmwright/cadquery-freecad-module/wiki/Advanced-Usage) is included in this Wiki. It explains how to alter settings that change the operation of the module, and how to access environment variables that are set when a script is executed.
+
 If you have any questions, we have a [Google Group](https://groups.google.com/forum/#!forum/cadquery) that you can join to get help from the core developers and other users.
 
 ## <a name="troubleshooting">Troubleshooting</a>
