@@ -15,7 +15,7 @@ If you're a user, please read on below to get started. If you're a developer, yo
 
 **Requires FreeCAD 0.14 or newer**
 
-Download the archive for the [latest release](https://github.com/jmwright/cadquery-freecad-module/releases) of this project, extract the archive, and copy the `cadquery-freecad-module` directory to FreeCAD's `Mod` directory on your system, renaming it if needed. The module is implemented completely in Python so it should just work the next time you start FreeCAD. Some typical `Mod` directory locations are as follows.
+Download the archive for the [latest release](https://github.com/jmwright/cadquery-freecad-module/releases) of this project, extract the archive, and copy the `cadquery-freecad-module` directory to FreeCAD's `Mod` directory on your system, renaming the module's directory if needed. The module is implemented completely in Python so it should just work the next time you start FreeCAD. Some typical `Mod` directory locations are as follows.
 
 ***Linux***
 * ~/.FreeCAD/Mod <-- Best place to install under linux
