@@ -10,6 +10,12 @@ All of the libraries that this module depends on have to be compiled into a zip 
 7. Run `python ./package_libraries.py gen` in the `Tools` directory.
 8. Replace the libs.zip file in the Libs directory with the one that's generated.
 
+## Compiling the Qt Resource File (For The CadQuery Logo)
+
+1. Install the PyQt4 development tools: `sudo apt install pyqt4-dev-tools`
+2. `cd` into the root directory of this module/workbench.
+3. Run the following command: `pyrcc4 ./CQGui/Resources/CadQuery.qrc -o CadQuery_rc.py`
+
 ## Future Enhancements
 
 ### Configuration File Settings
