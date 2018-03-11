@@ -12,9 +12,9 @@ All of the libraries that this module depends on have to be compiled into a zip 
 
 ## Compiling the Qt Resource File (For The CadQuery Logo)
 
-1. Install the PyQt4 development tools: `sudo apt install pyqt4-dev-tools`
+1. Install the PySide development tools: `sudo apt-get install pyside-tools`
 2. `cd` into the root directory of this module/workbench.
-3. Run the following command: `pyrcc4 ./CQGui/Resources/CadQuery.qrc -o CadQuery_rc.py`
+3. Run the following command: `pyside-rcc ./CQGui/Resources/CadQuery.qrc -o CadQuery_rc.py`
 
 ## Future Enhancements
 
