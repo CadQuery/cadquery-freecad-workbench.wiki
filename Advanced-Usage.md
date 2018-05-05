@@ -9,6 +9,9 @@ There are a few advanced features of this module that provide more control over 
 * **execute_on_save** - Automatically execute a script every time you save. The default is `False`.
 * **use_external_editor** - Automatically reloads and executes the open script when an external change is made. This allows users to use their preferred code editor instead of the one included with this module. The default is `False`.
 * **max_line_length** - The number of characters per line that is allowed before a line length warning is given. The default is `79` to help make scripts PEP8 compliant.
+* **font_size** - Sets the font size of the embedded Python editor (PyQode). Default is 10.
+* **execute_keybinding** - Allows a user to set the key (or key combo) that will execute the currently active script. Defaults to 'F2' and follows the [Qt shortcut key](https://doc.qt.io/qtcreator/creator-keyboard-shortcuts.html) conventions.
+* **report_execute_time** - Controls whether or not to display the time it took to execute a script. The script being executed must be [CQGI (CadQuery Gateway Interface)](http://dcowden.github.io/cadquery/cqgi.html) compliant, meaning that it uses the `show_object` function. Default is False.
 
 ## Environment Variables
 
