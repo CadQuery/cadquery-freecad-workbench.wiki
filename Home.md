@@ -2,7 +2,7 @@
 
 This module for FreeCAD is the fastest and easiest way to get started with CadQuery. 
 
-![User Interface](https://github.com/jmwright/cadquery-freecad-module/blob/master/Docs/cqfm_user_interface.png)
+![User Interface](https://github.com/jmwright/cadquery-freecad-module/blob/master/docs/cqfm_user_interface.png)
 
 If you're a user, please read on below to get started. If you're a developer, you might want to have a look at the [Developer Documentation](https://github.com/jmwright/cadquery-freecad-module/wiki/Developer-Documentation).
 
